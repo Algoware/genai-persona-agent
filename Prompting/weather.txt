@@ -1,0 +1,1 @@
+The weather in Gulmarg is Clear and +18°C.
